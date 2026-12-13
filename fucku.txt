@@ -1,0 +1,18 @@
+Data Collection | SQL, APIs, CSV, databases, web sources 
+Data Understanding | Shape, columns, data types, missing values, unique values 
+Data Cleaning | Missing values, duplicates, outliers, inconsistent data 
+Statistical Analysis | Mean, median, mode, variance, standard deviation, skewness, kurtosis, distributions 
+EDA | Univariate, Bivariate, Multivariate Analysis 
+Correlation Analysis | Pearson, Spearman, Kendall, Correlation Matrix, VIF 
+Statistical Hypothesis Testing | Z-test, T-test, Chi-square, ANOVA, P-value, Confidence Interval 
+Feature Engineering | New features, transformations, binning, date extraction, handling skewness 
+Feature Selection | Filter, Wrapper, Embedded Methods, RFE, Lasso 
+Encoding Categorical Variables | Label, Ordinal, One-Hot, Binary, Target Encoding 
+Scaling Numerical Features | StandardScaler, MinMaxScaler, RobustScaler, Normalization 
+Train-Test Split | Train-Test Split, Stratified Sampling, Cross-Validation 
+Model Building | Linear Regression, Logistic Regression, Decision Tree, Random Forest, SVM, KNN, XGBoost 
+Model Evaluation | MAE, MSE, RMSE, R², Accuracy, Precision, Recall, F1, ROC-AUC 
+Hyperparameter Tuning | GridSearchCV, RandomizedSearchCV, Bayesian Optimization, Optuna 
+Model Interpretation | SHAP, LIME, Feature Importance 
+Model Deployment | Flask, FastAPI, Streamlit, Docker, Cloud 
+Model Monitoring | Data Drift, Concept Drift, Performance Monitoring 
