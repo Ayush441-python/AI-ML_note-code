@@ -31,7 +31,6 @@ params = {
     "C": [0.01, 0.1, 1, 10, 100],
     "penalty": ["l1", "l2"],
     "solver": ["liblinear", "saga"],
-    "fit_intercept": [True, False],
     "class_weight": [None, "balanced"],
     "max_iter": [100, 200, 500, 1000]
 }
